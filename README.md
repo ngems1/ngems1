@@ -27,13 +27,15 @@
 
 ## 🏅 Certifications
 
-- ☁️ AWS Certified DevOps Engineer – Professional
-- ☁️ AWS Certified Solutions Architect – Associate
-- ☁️ AWS Certified Developer – Associate
-- ☸️ Certified Kubernetes Administrator (CKA)
-- 🧱 HashiCorp Certified: Terraform Associate
+<p align="left">
+  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_DevOps_Engineer_Professional-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS DevOps Engineer Professional" /></a>
+  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Associate" /></a>
+  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_Developer_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Developer Associate" /></a>
+  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/CKA_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA Kubernetes Administrator" /></a>
+  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/Terraform_Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform Associate" /></a>
+</p>
 
-👉 [Verify on Credly](https://www.credly.com/users/sebastien-ngembou)
+👉 [Verify all certifications on Credly](https://www.credly.com/users/sebastien-ngembou)
 
 ---
 
