@@ -49,24 +49,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="Helm" title="Helm" width="48" height="48" />
 </p>
 
-**GitOps & observability**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo Rollouts" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-</p>
-
-**Security (DevSecOps)**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/CodeQL-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white" alt="SonarQube" />
-  <img src="https://img.shields.io/badge/Checkov-6A3FD2?style=for-the-badge" alt="Checkov" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white" alt="Trivy" />
-  <img src="https://img.shields.io/badge/Kyverno-FF6F00?style=for-the-badge&logo=kyverno&logoColor=white" alt="Kyverno" />
-  <img src="https://img.shields.io/badge/cosign-2E2F71?style=for-the-badge&logo=sigstore&logoColor=white" alt="cosign" />
-</p>
-
 ---
 
 ## 🔥 My Stats
