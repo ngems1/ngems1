@@ -15,13 +15,13 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 I'm a **Cloud DevOps Engineer at Tech Consulting**, working across **AWS and Azure**.
-- 📈 **Reliability first:** monitoring and alerting with Prometheus, Grafana, and CloudWatch, incident response, runbooks, canary rollbacks, and autoscaling, all aimed at uptime and fast recovery.
-- 🏛️ **Architecture:** I design multi-account, multi-cloud AWS and GCP platforms (VPC, EKS, RDS, IAM) as Terraform code, built to be secure, scalable, and cost-aware. I hold AWS Solutions Architect and DevOps Professional certifications.
-- 🛡️ **DevSecOps:** scanning, signing, and policy checks built into every release.
-- 🌱 Currently building a **[Secure Multi-Cloud GitOps Platform](https://github.com/ngems1/Sec-GitOps-platform)** on AWS EKS and Google GKE.
-- 💼 Open to **Site Reliability Engineer (SRE)** and **Cloud Solutions Architect** roles.
-- 📫 Reach me at **ngemsebastien@gmail.com**
+- 🔭 **Cloud DevOps Engineer** at Tech Consulting, working across **AWS and Azure**
+- 🏗️ I build cloud infrastructure as code with **Terraform** and ship it through **CI/CD and GitOps** (GitHub Actions, Argo CD)
+- 📈 I keep systems reliable with **monitoring, alerting, incident response, and canary rollbacks**
+- 🛡️ I build security into every release: **code scanning, image signing, and policy checks**
+- 🌱 Currently building a **[Secure Multi-Cloud GitOps Platform](https://github.com/ngems1/Sec-GitOps-platform)** on AWS EKS and Google GKE
+- 💼 Open to **DevOps, SRE, and Cloud Solutions Architect** roles
+- 📫 **ngemsebastien@gmail.com**
 
 ---
 
