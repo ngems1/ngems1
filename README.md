@@ -1,5 +1,5 @@
 <h1 align="center">Hey there 👋, I'm Sebastien</h1>
-<h3 align="center">Site Reliability Engineer · Cloud Solutions Architect · AWS · Kubernetes (CKA)</h3>
+<h3 align="center">DevOps Engineer · SRE · Cloud Solutions Architect</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ngems1&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -47,9 +47,25 @@
   </a>
 </p>
 
-**Also:** Helm · Argo CD · Argo Rollouts · OpenTelemetry
+**GitOps & observability**
 
-**Security:** CodeQL · SonarQube · Checkov · Trivy · Kyverno · cosign
+<p align="left">
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo Rollouts" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+</p>
+
+**Security (DevSecOps)**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/CodeQL-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Checkov-6A3FD2?style=for-the-badge" alt="Checkov" />
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white" alt="Trivy" />
+  <img src="https://img.shields.io/badge/Kyverno-FF6F00?style=for-the-badge&logo=kyverno&logoColor=white" alt="Kyverno" />
+  <img src="https://img.shields.io/badge/cosign-2E2F71?style=for-the-badge&logo=sigstore&logoColor=white" alt="cosign" />
+</p>
 
 ---
 
