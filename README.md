@@ -42,17 +42,17 @@
 ## 🛠 Languages and Tools
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,ansible,docker,kubernetes,githubactions,gitlab,jenkins,prometheus,grafana,linux,py,bash,go,git&perline=9" alt="AWS, Azure, GCP, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Linux, Python, Bash, Go, Git" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,ansible,docker,kubernetes,githubactions,gitlab,jenkins" alt="AWS, Azure, GCP, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab, Jenkins" height="48" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,linux,py,bash,go,git" alt="Prometheus, Grafana, Linux, Python, Bash, Go, Git" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="Helm" title="Helm" width="48" height="48" />
 </p>
 
 **GitOps & observability**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
   <img src="https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo Rollouts" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
   <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
 
