@@ -69,32 +69,6 @@
 
 ---
 
-## 🚀 Featured Project
-
-### [Secure Multi-Cloud GitOps Platform](https://github.com/ngems1/Sec-GitOps-platform)
-
-- 🏛️ **Architecture:** AWS (VPC, EKS, RDS, IAM) and GKE provisioned with Terraform through GitHub Actions and OIDC, with no stored cloud keys.
-- 🕸️ **Hub-and-spoke GitOps:** a central Argo CD hub cluster manages the spoke clusters (dev and prod on EKS, plus GKE) from a single Git source of truth, using ApplicationSets to roll out apps and policies to every spoke the same way.
-- 🔁 **Delivery:** GitHub Actions + Argo CD deploy a 12-microservice app to Kubernetes, promoting the same tested image from dev to prod behind an approval gate.
-- 🛡️ **Security:** CodeQL SAST, Checkov, image scanning, and signed images on every release.
-- 📈 **Reliability (SRE):** Prometheus, Grafana, and canary rollbacks; failed Pods recovered in 5 seconds and autoscaling made the app ~10× faster under an 800-user stress test.
-
-## 📂 More Projects
-
-| Project | Focus |
-|---|---|
-| [k8s-pod-security-audit](https://github.com/ngems1/k8s-pod-security-audit) | Kubernetes security · Python |
-| [secure-container-pipeline](https://github.com/ngems1/secure-container-pipeline) | Container supply-chain security · Go |
-| [terraform-drift-detection](https://github.com/ngems1/terraform-drift-detection) | Terraform · drift detection · Python |
-| [argocd-applicationset-multicluster](https://github.com/ngems1/argocd-applicationset-multicluster) | Argo CD · multi-cluster GitOps |
-| [k8s-secret-sync-operator](https://github.com/ngems1/k8s-secret-sync-operator) | Kubernetes operator · secrets · Python |
-| [terraform-k8s-monitoring-stack](https://github.com/ngems1/terraform-k8s-monitoring-stack) | Terraform · Kubernetes monitoring |
-| [observability-sre](https://github.com/ngems1/observability-sre) | Observability · SRE practices · Python |
-| [cross-account-cicd](https://github.com/ngems1/cross-account-cicd) | AWS cross-account CI/CD |
-| [multi-az-vpc](https://github.com/ngems1/multi-az-vpc) | Terraform module for a multi-AZ VPC |
-
----
-
 ## 🔥 My Stats
 
 <p align="center">
