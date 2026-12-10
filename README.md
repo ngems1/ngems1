@@ -28,11 +28,11 @@
 ## 🏅 Certifications
 
 <p align="left">
-  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_DevOps_Engineer_Professional-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS DevOps Engineer Professional" /></a>
-  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Associate" /></a>
-  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/AWS_Developer_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Developer Associate" /></a>
-  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/CKA_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA Kubernetes Administrator" /></a>
-  <a href="https://www.credly.com/users/sebastien-ngembou"><img src="https://img.shields.io/badge/Terraform_Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform Associate" /></a>
+  <a href="https://www.credly.com/badges/a102dc9e-ffaa-4ed6-9f40-3b0b04e9da72/public_url" title="AWS Certified DevOps Engineer – Professional"><img src="https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/linkedin_thumb_image.png" alt="AWS Certified DevOps Engineer – Professional" width="110" /></a>
+  <a href="https://www.credly.com/badges/4f27bf77-efcc-4750-8e86-80d8065cc6dd/public_url" title="AWS Certified Solutions Architect – Associate"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/linkedin_thumb_image.png" alt="AWS Certified Solutions Architect – Associate" width="110" /></a>
+  <a href="https://www.credly.com/badges/2dad157d-1cb3-4960-aca3-02290fc784ce/public_url" title="AWS Certified Developer – Associate"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/linkedin_thumb_image.png" alt="AWS Certified Developer – Associate" width="110" /></a>
+  <a href="https://www.credly.com/badges/ad08e014-eecf-404c-ade5-6b406d754a86/public_url" title="CKA: Certified Kubernetes Administrator"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/linkedin_thumb_cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="110" /></a>
+  <a href="https://www.credly.com/badges/aaea69f1-5506-47f0-accf-c7e29d7a0c15/public_url" title="HashiCorp Certified: Terraform Associate (003)"><img src="https://images.credly.com/images/0dc62494-dc94-469a-83af-e35309f27356/linkedin_thumb_blob" alt="HashiCorp Certified: Terraform Associate (003)" width="110" /></a>
 </p>
 
 👉 [Verify all certifications on Credly](https://www.credly.com/users/sebastien-ngembou)
